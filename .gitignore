@@ -5,7 +5,7 @@ build/
 dist/
 *.zip
 # L'installatore di Inno Setup, che setup_maker.py scrive accanto a MESS.zip, tappa 14
-MESS-Setup-*.exe
+MESS-Setup*.exe
 
 # Campioni di descrizioni da leggere, rigenerabili con strumenti/campioni_descrizioni.py
 strumenti/campioni_descrizioni.txt

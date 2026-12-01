@@ -3,8 +3,9 @@ MESS, utilità: compila l'installatore con Inno Setup.
 Autori: Gabriele Battaglia (IZ4APU) & ClaudIA (Claude Opus 5.5, UltraCode).
 Nasce il 2026-10-23 con la tappa 14, dal modello di MeTeOra, per la richiesta di Gabriele: il
 pacchetto ha un installatore, che chiede di accettare la licenza. Compila MESS.iss col compilatore di
-Inno Setup 6, passandogli la versione di version.py, e scrive MESS-Setup-<versione>.exe nella
-cartella del progetto, accanto a MESS.zip. Si lancia dopo PyInstaller e zip_maker.py, con dist
+Inno Setup 6, passandogli la versione di version.py, e scrive MESS-Setup.exe nella cartella
+del progetto, accanto a MESS.zip: dal 2 dicembre 2026 il nome non ha la versione, perché il
+link a releases/latest/download resti valido. Si lancia dopo PyInstaller e zip_maker.py, con dist
 ripulita (prontuario, fase 7.0 e 7.5). Il compilatore si cerca nella variabile MESS_ISCC, poi sulla
 path, poi nelle cartelle dove Inno Setup si installa.
 """
@@ -44,7 +45,7 @@ def main():
     if esito.returncode:
         print(f"Installatore non creato: ISCC ha finito con il codice {esito.returncode}.")
         return esito.returncode
-    print(f"Installatore creato: MESS-Setup-{__version__}.exe")
+    print(f"Installatore creato: MESS-Setup.exe, versione {__version__}")
     return 0
 
 
